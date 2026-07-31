@@ -481,7 +481,7 @@ Este projeto está licenciado sob a MIT License - veja o arquivo [LICENSE](LICEN
 **Carlos Gomes**
 
 - GitHub: [@CarlosGomes07](https://github.com/CarlosGomes07)
-- Email: [seu-email@example.com]
+- Email: [carlosgomes1999@hotmail.com]
 
 ---
 
